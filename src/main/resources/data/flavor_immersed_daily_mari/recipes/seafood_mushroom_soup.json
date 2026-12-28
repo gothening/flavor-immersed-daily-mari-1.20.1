@@ -1,0 +1,27 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_whelks"
+    },
+    {
+      "item": "flavor_immersed_daily:fragrantmushroom"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:seafood_mushroom_soup"
+  },
+  "appliance": "pot",
+  "cookingTime": 155,
+  "container": {
+    "count": 1,
+    "item": "minecraft:bowl"
+  }
+}

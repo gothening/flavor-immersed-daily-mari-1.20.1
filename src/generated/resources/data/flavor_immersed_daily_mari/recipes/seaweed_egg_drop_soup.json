@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/laver"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:seaweed_egg_drop_soup"
+  },
+  "appliance": "pot",
+  "cookingTime": 150,
+  "container": {
+    "count": 1,
+    "item": "minecraft:bowl"
+  }
+}

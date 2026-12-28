@@ -1,0 +1,30 @@
+{
+  "parent": "flavor_immersed_daily_mari:first_dish",
+  "display": {
+    "icon": {
+      "item": "flavor_immersed_daily_mari:stir_fried_sea_anemone"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_mari.brave_eater.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_mari.brave_eater.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "flavor_immersed_daily_mari:stir_fried_sea_anemone"
+          ]
+        }
+      }
+    }
+  }
+}

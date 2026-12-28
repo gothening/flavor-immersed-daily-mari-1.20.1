@@ -1,0 +1,15 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:unbaked_seafood_pizza"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:seafood_pizza"
+  },
+  "appliance": "dryer",
+  "cookingTime": 210,
+  "mode": "oven"
+}

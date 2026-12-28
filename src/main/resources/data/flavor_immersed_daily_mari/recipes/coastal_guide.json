@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "patchouli"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:raw_laver"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:coastal_guide"
+  }
+}

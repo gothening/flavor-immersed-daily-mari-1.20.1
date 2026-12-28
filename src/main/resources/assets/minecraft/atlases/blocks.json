@@ -1,0 +1,68 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/acorn_barnacle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/beadlet_anemone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/coconut_crab"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/common_starfish"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/fiddler_crab"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/giant_green_anemone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/glass_sea_squirt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/hermit_crab"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/long_spined_urchin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/peacock_mantis_shrimp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/plumose_anemone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/red_sea_squirt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/slate_pencil_urchin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/snakelocks_anemone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/stalked_sea_squirt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "flavor_immersed_daily_mari:entity/strawberry_anemone"
+    }
+  ]
+}

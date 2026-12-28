@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_large_prawns"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:salt_grilled_prawn"
+  },
+  "appliance": "wok",
+  "cookingTime": 135
+}

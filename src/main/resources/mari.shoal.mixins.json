@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.flavor_immersed_daily_mari.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BiomeTemperature",
+    "BiomesMixin",
+    "SourceMixin",
+    "SurfaceMixin",
+    "BubbleColumnMixin",
+    "CookingMixin",
+    "TabAliasMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "mari.refmap.json",
+  "minVersion": "0.8.5"
+}

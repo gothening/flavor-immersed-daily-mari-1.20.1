@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily_mari:raw_green_tide_algae"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily:omelette"
+  }
+}

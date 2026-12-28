@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_razor_clams"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    },
+    {
+      "item": "flavor_immersed_daily:greenpepper"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:flash_fried_razor_clam"
+  },
+  "appliance": "wok",
+  "cookingTime": 95
+}

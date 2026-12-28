@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavor_immersed_daily:drysichuanpepper"
+    },
+    {
+      "item": "flavor_immersed_daily:salt"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "flavor_immersed_daily_mari:black_pepper_blend"
+  }
+}

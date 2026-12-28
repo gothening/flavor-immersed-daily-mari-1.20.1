@@ -1,0 +1,30 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_cockles"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:white_miso"
+    },
+    {
+      "item": "flavor_immersed_daily:toufu"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:seafood_miso_soup"
+  },
+  "appliance": "pot",
+  "cookingTime": 155,
+  "container": {
+    "count": 1,
+    "item": "minecraft:bowl"
+  }
+}

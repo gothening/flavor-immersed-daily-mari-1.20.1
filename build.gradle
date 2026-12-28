@@ -1,0 +1,63 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.148'
+}
+group = 'com.flavor_immersed_daily_mari'
+version = mod_version
+base.archivesName = mod_id + '-1.20.1-forge'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+def gameTests = gradle.startParameter.taskNames.any { it.endsWith('runGameTestServer') }
+legacyForge {
+    version = '1.20.1-47.4.12'
+    addModdingDependenciesTo sourceSets.test
+    runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file(project.findProperty('testDir') ?: 'runs/gametest')
+            sourceSet = sourceSets.test
+            systemProperty 'forge.enabledGameTestNamespaces', project.findProperty('testNamespaces') ?: mod_id + ',mari_port'
+            systemProperty 'mari.spawnDiagnostics', 'true'
+        }
+        client { client(); gameDirectory = file(project.findProperty('clientDir') ?: 'run') }
+        server { server(); programArgument '--nogui' }
+        data { data(); programArguments.addAll '--mod', mod_id, '--all', '--output', file('build/datagen').absolutePath }
+    }
+    mods { mari { sourceSet sourceSets.main; if (gameTests) sourceSet sourceSets.test } }
+}
+sourceSets.main.resources.srcDir 'src/generated/resources'
+sourceSets.main.java.srcDir 'src/generated/java'
+repositories {
+    exclusiveContent {
+        forRepository { flatDir { dirs 'libs', 'optional' } }
+        filter { includeGroup 'fidlibs' }
+    }
+}
+dependencies {
+    compileOnly fileTree('optional') { include 'Patchouli*.jar' }
+    if (project.hasProperty('patchouli')) modRuntimeOnly 'fidlibs:Patchouli-1.20.1-84.1-FORGE:local'
+    fileTree('libs').matching { include '*.jar' }.each { file ->
+        def name = file.name - '.jar'
+        if (name.startsWith('com.fidtest.fidworkblock-')) modImplementation "fidlibs:$name:local"
+        else modRuntimeOnly "fidlibs:${name}:local"
+    }
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+mixin {
+    add sourceSets.main, 'mari.refmap.json'
+    config 'mari.shoal.mixins.json'
+}
+jar { manifest.attributes 'MixinConfigs': 'mari.shoal.mixins.json' }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs','1000']
+}
+processResources {
+    exclude '.cache/**'
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/mods.toml') { expand mod_version: mod_version }
+}
+
+ext.fidMinecraft = '1.20.1'
+ext.fidChinese = '碧海听潮生'
+ext.fidEnglish = 'mari'
+apply from: 'fid-release.gradle'

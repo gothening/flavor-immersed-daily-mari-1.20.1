@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "pot",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_clams"
+    },
+    {
+      "item": "flavor_immersed_daily:chinesechives"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:wheatflour"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_argo:clam_chive_dough_drop_soup"
+  },
+  "cookingTime": 120,
+  "experience": 0.5
+}

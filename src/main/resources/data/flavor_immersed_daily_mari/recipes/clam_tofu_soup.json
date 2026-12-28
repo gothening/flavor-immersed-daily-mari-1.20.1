@@ -1,0 +1,27 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_clams"
+    },
+    {
+      "item": "flavor_immersed_daily:toufu"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:ginger"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:clam_tofu_soup"
+  },
+  "appliance": "pot",
+  "cookingTime": 150,
+  "container": {
+    "count": 1,
+    "item": "minecraft:bowl"
+  }
+}

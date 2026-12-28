@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_crabs"
+    },
+    {
+      "item": "flavor_immersed_daily:drieddicedbread"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:crab_cakes"
+  },
+  "appliance": "wok",
+  "cookingTime": 150
+}

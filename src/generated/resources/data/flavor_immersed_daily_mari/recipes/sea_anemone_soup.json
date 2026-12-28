@@ -1,0 +1,24 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/safe_anemones"
+    },
+    {
+      "item": "flavor_immersed_daily:tidywater"
+    },
+    {
+      "item": "flavor_immersed_daily:scallion_2"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:sea_anemone_soup"
+  },
+  "appliance": "pot",
+  "cookingTime": 150,
+  "container": {
+    "count": 1,
+    "item": "minecraft:bowl"
+  }
+}

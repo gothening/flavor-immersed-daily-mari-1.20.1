@@ -1,0 +1,43 @@
+{
+  "parent": "flavor_immersed_daily_argo:farm_tools",
+  "display": {
+    "icon": {
+      "item": "flavor_immersed_daily_argo:waterwheel"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.waterwheel.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.waterwheel.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "flavor_immersed_daily_argo:waterwheel"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ]
+}

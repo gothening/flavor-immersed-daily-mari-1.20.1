@@ -1,0 +1,14 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "steambox",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_large_prawns"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_argo:boiled_prawn"
+  },
+  "cookingTime": 200
+}

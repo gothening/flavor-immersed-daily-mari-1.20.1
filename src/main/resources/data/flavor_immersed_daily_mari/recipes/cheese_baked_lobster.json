@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_lobsters"
+    },
+    {
+      "item": "flavor_immersed_daily_mari:coastal_cheese"
+    },
+    {
+      "item": "flavor_immersed_daily:butter"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:cheese_baked_lobster"
+  },
+  "appliance": "pot",
+  "cookingTime": 185
+}

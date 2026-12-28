@@ -1,0 +1,38 @@
+{
+  "parent": "flavor_immersed_daily_argo:dongli_nanshanju",
+  "display": {
+    "icon": {
+      "item": "flavor_immersed_daily_argo:insect_net"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.insect_net.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.insect_net.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "flavor_immersed_daily_argo:insect_net"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ]
+}

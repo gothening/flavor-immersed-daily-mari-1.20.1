@@ -1,0 +1,38 @@
+{
+  "parent": "flavor_immersed_daily_argo:dongli_nanshanju",
+  "display": {
+    "icon": {
+      "item": "flavor_immersed_daily_argo:fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.flavor_immersed_daily_argo.first_rod.title"
+    },
+    "description": {
+      "translate": "advancements.flavor_immersed_daily_argo.first_rod.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "flavor_immersed_daily_argo:fishing_rod"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "flavor_immersed_daily_argo"
+    }
+  ]
+}

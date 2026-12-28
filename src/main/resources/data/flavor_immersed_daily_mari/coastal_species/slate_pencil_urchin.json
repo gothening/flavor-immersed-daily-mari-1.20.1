@@ -1,0 +1,28 @@
+{
+  "entity": "flavor_immersed_daily_mari:slate_pencil_urchin",
+  "ingredient": "flavor_immersed_daily_mari:specimen_slate_pencil_urchin",
+  "static": true,
+  "reef_role": "guest",
+  "harvest": "hand",
+  "spawn": {
+    "order": 1013,
+    "weight": 20,
+    "max_depth": 8,
+    "local_cap": 2,
+    "habitats": [
+      {
+        "region": "rocky_shore",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate"
+        ]
+      },
+      {
+        "region": "warm_ocean",
+        "substrates": [
+          "flavor_immersed_daily_mari:crab_substrate",
+          "flavor_immersed_daily_mari:substrate/reef"
+        ]
+      }
+    ]
+  }
+}

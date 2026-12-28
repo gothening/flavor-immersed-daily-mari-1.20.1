@@ -1,0 +1,20 @@
+{
+  "type": "fidworkblock:cooking",
+  "appliance": "wok",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_large_prawns"
+    },
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_large_prawns"
+    },
+    {
+      "item": "flavor_immersed_daily:wheatflour"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_argo:typhoon_shelter_prawn"
+  },
+  "cookingTime": 100
+}

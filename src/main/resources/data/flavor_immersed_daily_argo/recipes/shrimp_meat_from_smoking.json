@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.5,
+  "ingredient": {
+    "tag": "flavor_immersed_daily_mari:foods/raw_shrimps"
+  },
+  "result": "flavor_immersed_daily_argo:shrimp_meat"
+}

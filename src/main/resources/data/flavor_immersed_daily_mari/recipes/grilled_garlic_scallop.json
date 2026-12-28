@@ -1,0 +1,17 @@
+{
+  "type": "fidworkblock:cooking",
+  "ingredients": [
+    {
+      "tag": "flavor_immersed_daily_mari:foods/raw_scallops"
+    },
+    {
+      "item": "flavor_immersed_daily_argo:garlic_mince"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "flavor_immersed_daily_mari:grilled_garlic_scallop"
+  },
+  "appliance": "pot",
+  "cookingTime": 155
+}
