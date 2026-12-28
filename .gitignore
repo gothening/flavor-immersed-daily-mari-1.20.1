@@ -12,6 +12,7 @@ crash-reports/
 .idea/
 .vscode/
 .settings/
+.agents/
 .codex/
 .classpath
 .project
